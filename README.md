@@ -26,8 +26,7 @@ Benchmarking **PyTorch FP16** against **INT8** and **INT4** post-training quanti
 │   └── pareto_plot.png
 ├── benchmarks/
 │   └── results.csv
-├── notebooks/
-│   └── llm_quantization_benchmark.ipynb
+├── llm_quantization_benchmark.ipynb
 ├── requirements.txt
 └── README.md
 ```
